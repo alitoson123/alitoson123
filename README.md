@@ -1,24 +1,28 @@
-# 💫 About Me:
-👋 Hi, I'm Ali<br><br>I'm a Flutter Developer passionate about building clean, scalable mobile applications for Android & iOS using a single codebase.<br><br>💙 Flutter enthusiast with hands-on experience in real projects<br><br>🧠 Strong understanding of state management, clean architecture, and REST APIs<br><br>🚀 Built and published apps like Cardify (AI-powered flashcards)<br><br>🛠️ Experienced with Firebase, Git, and app deployment<br><br>📚 Continuously learning and improving my problem-solving & soft skills<br><br>🌍 Career goal: work abroad, grow professionally, and build impactful products<br><br>I care about code quality, user experience, and actually shipping apps — not just tutorials.
+# Hi, I'm Ali Toson
 
+I'm a Flutter developer in Cairo, Egypt. I build mobile apps for Android and iOS and take them from first screen to store release.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/ali.toson.2025?locale=ar_AR) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-toson-b607b2288/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UC2Eyhl4i12jBsHsz7x7iyrg) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alitoson1234567@gmail.com) 
+[Portfolio](https://ali-toson.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ali-toson/) · [Email](mailto:alitoson1234567@gmail.com)
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)  ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)  ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=alitoson123&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=alitoson123&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=alitoson123&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Featured projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it is | Built with |
+|---|---|---|
+| **[Cardify](https://github.com/alitoson123/SmartCardz)**<br>[Google Play](https://play.google.com/store/apps/details?id=com.cardify.smartcards) · [App Store](https://apps.apple.com/us/app/cardify-ai-flashcards/id6768819763) | AI flashcards with spaced repetition and subscriptions | Flutter, Firebase, RevenueCat |
+| **[LEB Sports Community](https://github.com/alitoson123/fitness-app)** | Marketplace connecting trainees with verified coaches, with booking and rescheduling | Flutter, Firebase, 250+ tests |
+| **[Intervue AI](https://github.com/alitoson123/interview_app)** | Voice-based mock interviews with AI-generated questions | Flutter, Cloud Functions, Gemini |
+| **Mjabid**<br>[Google Play](https://play.google.com/store/apps/details?id=com.mjabid.mygame&hl=ar) · [App Store](https://apps.apple.com/us/app/%D9%85%D8%AC%D8%A7%D8%A8%D9%8A%D8%AF/id6806367656) | Online multiplayer card game for a client in Saudi Arabia; I worked on the iOS app and its releases | Capacitor, Firebase, RevenueCat |
+| **[Odoo Sales App](https://github.com/alitoson123/odoo_job_task)** | Offline-first sales app for Odoo ERP | Flutter, Dio, Hive, 88 tests |
+| **[ApplyZone](https://github.com/alitoson123/super_career_ai)** | Job matching with tailored CVs; graduation project | Flutter, Gemini |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=alitoson123&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Tech I use
 
----
-[![](https://visitcount.itsvg.in/api?id=alitoson123&icon=0&color=0)](https://visitcount.itsvg.in)
+**Mobile:** Flutter, Dart, Kotlin<br>
+**State and architecture:** Bloc/Cubit, Clean Architecture, MVVM<br>
+**Backend:** Firebase, Supabase, REST APIs<br>
+**Storage:** Hive, Room<br>
+**Release:** Google Play, App Store, Codemagic, GitHub Actions
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Contact
+
+I'm open to Flutter roles and freelance projects. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/ali-toson/) or [email](mailto:alitoson1234567@gmail.com).
